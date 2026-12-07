@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCIO AI Lab</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scioailab.github.io/">
+<meta property="og:title" content="SCIO AI Lab — Knowledge that leads">
+<meta property="og:description" content="AI простыми словами: инструменты, разборы, эксперименты. YouTube, Telegram, Instagram, TikTok, X, Threads, Facebook.">
+<meta property="og:image" content="https://scioailab.github.io/thumb.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://scioailab.github.io/thumb.jpg">
+<meta name="theme-color" content="#07080C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%22600%22%20viewBox%3D%220%200%20600%20600%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22f%22%20gradientUnits%3D%22userSpaceOnUse%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%2248%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23FFD27A%22/%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23F2703F%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23B3330A%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22%230B0D12%22/%3E%3Cg%20transform%3D%22skewX%28-10%29%22%3E%3Cpath%20d%3D%22M-30%20220%20L170%20202.0%20L134.0%20220%20L170%20238.0%20Z%22%20fill%3D%22%23C2410C%22/%3E%3Cpath%20d%3D%22M10%20270%20L160%20259.0%20L133.0%20270%20L160%20281.0%20Z%22%20fill%3D%22%23F2703F%22/%3E%3Cpath%20d%3D%22M-30%20318%20L160%20298.0%20L125.79999999999998%20318%20L160%20338.0%20Z%22%20fill%3D%22%23C2410C%22/%3E%3Cpath%20d%3D%22M30%20368%20L160%20357.0%20L136.6%20368%20L160%20379.0%20Z%22%20fill%3D%22%23F5C25B%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28155%20145%29%20scale%286.2%29%22%20fill%3D%22none%22%3E%3Cg%20transform%3D%22translate%283.2%203.2%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%282.8000000000000003%202.8000000000000003%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%282.4000000000000004%202.4000000000000004%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%282.0%202.0%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%281.6%201.6%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%281.2000000000000002%201.2000000000000002%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%280.8%200.8%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%280.4%200.4%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%280.0%200.0%29%22%20stroke%3D%22%23F5C25B%22%20stroke-width%3D%2215%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%23F5C25B%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%283.2%203.2%29%22%20stroke%3D%22%235A1D05%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%282.8000000000000003%202.8000000000000003%29%22%20stroke%3D%22%235A1D05%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%282.4000000000000004%202.4000000000000004%29%22%20stroke%3D%22%235A1D05%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%282.0%202.0%29%22%20stroke%3D%22%235A1D05%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%281.6%201.6%29%22%20stroke%3D%22%235A1D05%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%281.2000000000000002%201.2000000000000002%29%22%20stroke%3D%22%235A1D05%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%280.8%200.8%29%22%20stroke%3D%22%235A1D05%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%280.4%200.4%29%22%20stroke%3D%22%235A1D05%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Cg%20stroke%3D%22url%28%23f%29%22%20stroke-width%3D%229%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219.5%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%227.5%22%20fill%3D%22%23F5C25B%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%226%22%20fill%3D%22%2312151C%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%221.6%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%22.7%22/%3E%3C/g%3E%3C/svg%3E">
+<meta name="description" content="SCIO AI Lab — AI простыми словами. Knowledge that leads.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, premium, a game studio title screen rather than a link list
+   IDEA: dawn over a planet — night sky, a fire horizon, light rising (ночь → огонь → свет)
+   PICTURE: the real SCIO Fire wordmark with speed streaks above a burning horizon, embers rising
+   COLOUR and TYPE: night #07080C, ignis #F2703F, deep #C2410C, lumen #F5C25B; Unbounded + Manrope
+   LAYOUT: full-bleed hero, then one 600px column: featured YouTube, rows, pillars, philosophy, contact */
+:root{color-scheme:dark;--bg:#07080C;--ink:#F4EFE6;--mut:#9C978E;--dim:#6F6A63;--fire:#F2703F;--deep:#C2410C;--gold:#F5C25B;--line:rgba(244,239,230,.09);--disp:Unbounded,"Arial Black",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+.col{width:min(600px,100%);margin:0 auto;padding:0 20px}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:clamp(460px,calc(36vw + 220px),680px);display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.horizon{position:absolute;left:50%;top:calc(100% - clamp(100px,9vw,130px));width:max(190vw,720px);height:90vw;max-width:3400px;max-height:1100px;transform:translateX(-50%);border-radius:50%;z-index:-1;background:var(--bg);
+ box-shadow:0 -2px 0 rgba(245,194,91,.85),0 -8px 30px rgba(242,112,63,.6),0 -40px 110px rgba(194,65,12,.45)}
+.glow{position:absolute;left:0;right:0;bottom:0;height:75%;z-index:-1;background:radial-gradient(60% 70% at 50% 100%,rgba(194,65,12,.42),rgba(194,65,12,.12) 55%,transparent 80%)}
+.hero-in{text-align:center;padding:56px 20px clamp(130px,13vw,190px);width:100%}
+.mark{width:min(620px,100%);height:auto;display:block;margin:0 auto}
+.lab{display:inline-flex;align-items:center;gap:14px;margin-top:6px}
+.lab b{font:700 15px/1 var(--disp);color:var(--gold);border:2px solid var(--gold);padding:8px 12px 7px;transform:skewX(-12deg);display:inline-block}
+.lab span{font:600 15px/1.2 Manrope,sans-serif;color:var(--ink);opacity:.85}
+.streak{animation:dash 2.6s cubic-bezier(.2,.7,.2,1) both}
+.streak:nth-child(2){animation-delay:.08s}.streak:nth-child(3){animation-delay:.16s}.streak:nth-child(4){animation-delay:.24s}.streak:nth-child(5){animation-delay:.32s}
+@keyframes dash{from{transform:translateX(-120px);opacity:0}to{transform:none;opacity:1}}
+.lang{position:absolute;top:16px;right:16px;z-index:2;display:flex;padding:3px;border-radius:999px;background:rgba(7,8,12,.6);border:1px solid var(--line);backdrop-filter:blur(6px)}
+.lang button{min-width:44px;min-height:36px;border:0;border-radius:999px;background:none;color:var(--mut);font:700 13px Manrope,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:#1A0E06}
+.lang button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style>
+<header class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="glow" aria-hidden="true"></div><div class="horizon" aria-hidden="true"></div>
+  <div class="lang" role="group" aria-label="Язык"><button type="button" data-l="ru">RU</button><button type="button" data-l="uz">UZ</button><button type="button" data-l="en">EN</button></div>
+  <div class="hero-in">
+    <h1 style="margin:0"><svg class="mark" viewBox="-10 140 1140 320" role="img" aria-label="SCIO"><defs><linearGradient id="f" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="48"><stop offset="0" stop-color="#FFD27A"/><stop offset=".5" stop-color="#F2703F"/><stop offset="1" stop-color="#B3330A"/></linearGradient></defs>
+
+<g transform="skewX(-12)"><path class="streak" d="M0 210 L260 190.0 L213.2 210 L260 230.0 Z" fill="#C2410C"/><path class="streak" d="M30 262 L250 249.0 L210.39999999999998 262 L250 275.0 Z" fill="#F2703F"/><path class="streak" d="M0 316 L250 293.0 L205.0 316 L250 339.0 Z" fill="#C2410C"/><path class="streak" d="M50 370 L250 357.0 L214.0 370 L250 383.0 Z" fill="#F5C25B"/><path class="streak" d="M20 410 L230 399.0 L192.2 410 L230 421.0 Z" fill="#F2703F"/></g>
+<g transform="translate(260 160) scale(5.4) skewX(-12)" fill="none"><g transform="translate(3.2 3.2)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(2.8000000000000003 2.8000000000000003)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(2.4000000000000004 2.4000000000000004)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(2.0 2.0)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(1.6 1.6)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(1.2000000000000002 1.2000000000000002)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(0.8 0.8)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(0.4 0.4)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(0.0 0.0)" stroke="#F5C25B" stroke-width="15"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/><circle cx="133" cy="24" r="6" fill="#F5C25B" stroke="none"/></g><g transform="translate(3.2 3.2)" stroke="#5A1D05" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><g transform="translate(2.8000000000000003 2.8000000000000003)" stroke="#5A1D05" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><g transform="translate(2.4000000000000004 2.4000000000000004)" stroke="#5A1D05" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><g transform="translate(2.0 2.0)" stroke="#5A1D05" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><g transform="translate(1.6 1.6)" stroke="#5A1D05" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><g transform="translate(1.2000000000000002 1.2000000000000002)" stroke="#5A1D05" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><g transform="translate(0.8 0.8)" stroke="#5A1D05" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><g transform="translate(0.4 0.4)" stroke="#5A1D05" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><g stroke="url(#f)" stroke-width="9"><path d="M28 9.5A9.5 9.5 0 1 0 20 24A9.5 9.5 0 1 1 12 38.5"/><path d="M81.4 10.6A19 19 0 1 0 81.4 37.4"/><path d="M99 0.5V47.5"/><circle cx="133" cy="24" r="19"/></g><circle cx="133" cy="24" r="7.5" fill="#F5C25B"/><circle cx="133" cy="24" r="6" fill="#12151C"/><circle cx="131" cy="22" r="1.6" fill="#FFFFFF" fill-opacity=".7"/></g></svg></h1>
+    <div class="lab"><b>AI LAB</b><span>Knowledge that leads</span></div>
+  </div>
+</header>
+
+<style>
+.intro{padding:8px 0 34px;text-align:center;animation:up .7s .2s both}
+.intro h2{font:700 clamp(26px,6.4vw,38px)/1.08 var(--disp);margin:0 0 12px;text-wrap:balance}
+.intro h2 em{font-style:normal;color:var(--gold)}
+.intro p{margin:0 auto;max-width:38ch;color:var(--mut);font-size:17px;text-wrap:balance}
+.intro p+p{margin-top:4px;color:var(--ink);opacity:.7}
+</style>
+<section class="col intro">
+  <h2 data-i="h2">AI простыми <em>словами</em></h2>
+  <p data-i="intro">Разбираем нейросети, тестируем инструменты и показываем, как они экономят время в работе, учёбе и бизнесе.</p>
+  <p data-i="uz" lang="uz">Sun'iy intellekt — oddiy tilda.</p>
+</section>
+
+<style>
+.feat{position:relative;display:block;border-radius:22px;padding:26px 24px 24px;overflow:hidden;isolation:isolate;animation:up .7s .3s both;
+ background:radial-gradient(120% 140% at 100% 0%,rgba(242,112,63,.38),transparent 55%),linear-gradient(160deg,#1A1210,#0E0F14 70%);
+ border:1px solid rgba(245,194,91,.28);box-shadow:0 30px 60px -30px rgba(194,65,12,.6)}
+.feat svg.st{position:absolute;right:-14px;top:18px;width:min(44%,240px);height:auto;z-index:-1;opacity:.85}
+.feat small{display:block;color:var(--gold);font-weight:700;font-size:13px;margin-bottom:10px}
+.feat strong{display:block;font:700 clamp(30px,8vw,42px)/1 var(--disp);margin-bottom:10px}
+.feat p{margin:0 0 20px;color:#CFC7BB;max-width:30ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:linear-gradient(180deg,#FFD27A,var(--gold));color:#1A0E06;font-weight:700;transition:transform .2s,box-shadow .2s}
+.feat:hover .btn,.feat:focus-visible .btn{transform:translateX(4px);box-shadow:0 10px 30px rgba(245,194,91,.35)}
+.feat:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+<section class="col" aria-label="YouTube">
+  <a class="feat" href="https://youtube.com/@scioailab" target="_blank" rel="noopener">
+    <svg class="st" viewBox="0 0 260 120" aria-hidden="true"><g transform="skewX(-12)"><path d="M40 10 L300 0 L253 10 L300 20Z" fill="#C2410C"/><path d="M70 40 L300 33 L260 40 L300 47Z" fill="#F2703F"/><path d="M40 70 L300 58 L255 70 L300 82Z" fill="#C2410C"/><path d="M90 100 L300 93 L264 100 L300 107Z" fill="#F5C25B"/></g></svg>
+    <small data-i="fs">Главный канал</small>
+    <strong>YouTube</strong>
+    <p data-i="fp">Разборы AI-инструментов и эксперименты — новое видео каждую неделю.</p>
+    <span class="btn"><span data-i="fb">Смотреть канал</span> <span aria-hidden="true">→</span></span>
+  </a>
+</section>
+
+<style>
+.list{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line)}
+.list li{animation:up .6s both;animation-delay:calc(var(--n) * 70ms + .4s)}
+.list a{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto 44px;align-items:center;gap:16px;min-height:84px;padding:14px 6px;border-bottom:1px solid var(--line);isolation:isolate}
+.list a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(242,112,63,.16),rgba(242,112,63,0) 80%);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.list a:hover::before,.list a:focus-visible::before{transform:none}
+.list a:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.nm{display:block;font:500 clamp(20px,5.4vw,24px)/1.15 var(--disp)}
+.hd{display:block;font:600 13px/1.4 Manrope,sans-serif;color:var(--dim);margin-top:4px}
+.wt{color:var(--mut);font-size:14px;text-align:right;white-space:nowrap}
+.go{width:44px;height:44px;border-radius:50%;border:1px solid rgba(245,194,91,.45);display:grid;place-items:center;color:var(--gold);transition:background .25s,color .25s,transform .25s}
+.list a:hover .go,.list a:focus-visible .go{background:var(--gold);color:#1A0E06;transform:rotate(-45deg)}
+@media(max-width:440px){.wt{display:none}.list a{grid-template-columns:minmax(0,1fr) 44px}}
+</style>
+<nav class="col" aria-label="Соцсети"><ul class="list" id="list"></ul></nav>
+
+<style>
+.pil{margin-top:56px}
+.pil h3,.path h3{font:700 13px/1.3 Manrope,sans-serif;color:var(--mut);margin:0 0 18px;text-align:center}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pc{padding:18px 14px 16px;border-radius:16px;background:#0E0F15;border:1px solid var(--line);position:relative;overflow:hidden}
+.pc::before{content:"";position:absolute;left:14px;right:14px;top:0;height:2px;background:linear-gradient(90deg,var(--fire),var(--gold))}
+.pc svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.pc b{display:block;font:700 15px/1.2 var(--disp);margin-bottom:6px}
+.pc p{margin:0;font-size:13.5px;line-height:1.45;color:var(--mut)}
+@media(max-width:520px){.pgrid{grid-template-columns:minmax(0,1fr)}.pc{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:10px;align-items:start}.pc svg{grid-row:span 2;margin:2px 0 0}}
+</style>
+<section class="col pil">
+  <h3 data-i="inT">Что внутри</h3>
+  <div class="pgrid">
+    <div class="pc"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><b data-i="p1">Инструменты</b><p data-i="p1d">Обзоры AI-сервисов, которые реально полезны</p></div>
+    <div class="pc"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6M11 8v6"/></svg><b data-i="p2">Разборы</b><p data-i="p2d">Как это работает — без сложных терминов</p></div>
+    <div class="pc"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg><b data-i="p3">Эксперименты</b><p data-i="p3d">Проверяем AI на реальных задачах</p></div>
+  </div>
+</section>
+
+<style>
+.path{margin:56px auto 0;padding-top:34px;border-top:1px solid var(--line)}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:center}
+.steps::before{content:"";position:absolute;top:13px;left:16%;right:16%;height:2px;background:linear-gradient(90deg,#2A2C36,var(--fire),var(--gold))}
+.dot{position:relative;width:28px;height:28px;border-radius:50%;margin:0 auto 12px;border:2px solid var(--bg)}
+.steps b{display:block;font:700 17px/1.2 var(--disp);margin-bottom:6px}
+.steps p{margin:0;font-size:14px;color:var(--mut);line-height:1.45}
+</style>
+<section class="col path">
+  <h3 data-i="phT">Философия SCIO</h3>
+  <div class="steps">
+    <div><div class="dot" style="background:#262833;box-shadow:0 0 0 1px #3A3D4A"></div><b data-i="n1">Ночь</b><p data-i="n1d">Вопрос, на который пока нет ответа</p></div>
+    <div><div class="dot" style="background:var(--fire);box-shadow:0 0 18px var(--fire)"></div><b data-i="n2">Огонь</b><p data-i="n2d">Поиск, тесты и эксперименты</p></div>
+    <div><div class="dot" style="background:var(--gold);box-shadow:0 0 22px var(--gold)"></div><b data-i="n3">Свет</b><p data-i="n3d">Знание, которое ведёт вперёд</p></div>
+  </div>
+</section>
+
+<style>
+.contact{margin-top:56px;padding:24px;border-radius:20px;background:#0F1016;border:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.contact small{display:block;color:var(--mut);font-size:13px}
+.contact code{font:600 17px/1.3 Manrope,sans-serif;color:var(--ink)}
+.cp{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(245,194,91,.45);background:transparent;color:var(--gold);font:700 14px Manrope,sans-serif;cursor:pointer}
+.cp:hover{background:rgba(245,194,91,.1)}.cp:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.share{display:flex;justify-content:center;margin-top:22px}
+.share .cp{color:var(--ink);border-color:var(--line)}
+footer{padding:36px 20px 48px;text-align:center;color:var(--dim);font-size:13px}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:5;display:none}
+.bar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:999px;background:linear-gradient(180deg,#FFD27A,var(--gold));color:#1A0E06;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+@media(max-width:700px){.bar{display:block;transform:translateY(120%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}.bar.on{transform:none}footer{padding-bottom:96px}}
+</style>
+<section class="col">
+  <div class="contact">
+    <div><small data-i="ct">Сотрудничество и реклама</small><code>scioailab@gmail.com</code></div>
+    <button class="cp" id="cp" type="button" data-i="cp">Скопировать</button>
+  </div>
+  <div class="share"><button class="cp" id="sh" type="button" data-i="sh">Поделиться страницей</button></div>
+</section>
+<footer>© 2026 SCIO Group · SCIO AI Lab · <span data-i="city">Ташкент</span></footer>
+<div class="bar" id="bar"><a href="https://t.me/scioailab" target="_blank" rel="noopener"><span data-i="st">Подписаться в Telegram</span> <span aria-hidden="true">→</span></a></div>
+
+<script>
+{
+const PAGE='https://scioailab.github.io/';
+
+const T={
+ru:{h2:'AI простыми <em>словами</em>',intro:'Разбираем нейросети, тестируем инструменты и показываем, как они экономят время в работе, учёбе и бизнесе.',uz:"Sun'iy intellekt — oddiy tilda.",
+ fs:'Главный канал',fp:'Разборы AI-инструментов и эксперименты — новое видео каждую неделю.',fb:'Смотреть канал',
+ inT:'Что внутри',p1:'Инструменты',p1d:'Обзоры AI-сервисов, которые реально полезны',p2:'Разборы',p2d:'Как это работает — без сложных терминов',p3:'Эксперименты',p3d:'Проверяем AI на реальных задачах',
+ w0:'Новости каждый день',w1:'Reels и карусели',w2:'Короткие видео',w3:'Мысли и находки',w4:'Обсуждения',w5:'Сообщество',
+ phT:'Философия SCIO',n1:'Ночь',n1d:'Вопрос, на который пока нет ответа',n2:'Огонь',n2d:'Поиск, тесты и эксперименты',n3:'Свет',n3d:'Знание, которое ведёт вперёд',
+ ct:'Сотрудничество и реклама',cp:'Скопировать',cpd:'Скопировано ✓',sh:'Поделиться страницей',shd:'Ссылка скопирована ✓',st:'Подписаться в Telegram',city:'Ташкент',sel:'Выделите текст'},
+uz:{h2:'AI <em>oddiy tilda</em>',intro:"Neyrotarmoqlarni tahlil qilamiz, vositalarni sinaymiz va ular ish, o'qish va biznesda vaqtni qanday tejashini ko'rsatamiz.",uz:'',
+ fs:'Asosiy kanal',fp:'AI vositalari tahlili va tajribalar — har hafta yangi video.',fb:"Kanalni ko'rish",
+ inT:'Ichida nima bor',p1:'Vositalar',p1d:'Haqiqatan foydali AI-servislar sharhi',p2:'Tahlillar',p2d:'Qanday ishlaydi — murakkab atamalarsiz',p3:'Tajribalar',p3d:"AI'ni real vazifalarda sinaymiz",
+ w0:'Har kuni yangiliklar',w1:'Reels va karusellar',w2:'Qisqa videolar',w3:'Fikrlar va topilmalar',w4:'Muhokamalar',w5:'Hamjamiyat',
+ phT:'SCIO falsafasi',n1:'Tun',n1d:"Hali javobi yo'q savol",n2:'Olov',n2d:'Izlanish, sinov va tajribalar',n3:'Nur',n3d:'Oldinga yetaklovchi bilim',
+ ct:'Hamkorlik va reklama',cp:'Nusxa olish',cpd:'Nusxalandi ✓',sh:'Sahifani ulashish',shd:'Havola nusxalandi ✓',st:"Telegram'ga obuna bo'lish",city:'Toshkent',sel:"Matnni belgilang"},
+en:{h2:'AI in <em>plain words</em>',intro:'We break down neural networks, test AI tools and show how they save time at work, in study and in business.',uz:'',
+ fs:'Main channel',fp:'AI tool breakdowns and experiments — a new video every week.',fb:'Watch the channel',
+ inT:"What's inside",p1:'Tools',p1d:'Reviews of AI services that are actually useful',p2:'Breakdowns',p2d:'How it works — no jargon',p3:'Experiments',p3d:'Putting AI to work on real tasks',
+ w0:'Daily news',w1:'Reels and carousels',w2:'Short videos',w3:'Thoughts and finds',w4:'Discussions',w5:'Community',
+ phT:'The SCIO philosophy',n1:'Night',n1d:'A question with no answer yet',n2:'Fire',n2d:'Search, tests and experiments',n3:'Light',n3d:'Knowledge that leads the way',
+ ct:'Partnerships and ads',cp:'Copy',cpd:'Copied ✓',sh:'Share this page',shd:'Link copied ✓',st:'Join on Telegram',city:'Tashkent',sel:'Select the text'}
+};
+const L=[
+ ['Telegram','t.me/scioailab','https://t.me/scioailab','w0','TG','#F2703F','#fff'],
+ ['Instagram','@scioailab','https://instagram.com/scioailab','w1','IG','#F5C25B','#12151C'],
+ ['TikTok','@scio.ai.lab','https://www.tiktok.com/@scio.ai.lab','w2','TT','#12151C','#fff'],
+ ['X','@scioailab','https://x.com/scioailab','w3','X','#fff','#12151C'],
+ ['Threads','@scioailab','https://www.threads.com/@scioailab','w4','TH','#C2410C','#fff'],
+ ['Facebook','SCIO AI Lab','https://www.facebook.com/profile.php?id=61597221781281','w5','FB','#FFF4DC','#12151C']
+];
+let lang='ru';
+try{const s=localStorage.getItem('scio-lang');if(T[s])lang=s;else if(/^uz/i.test(navigator.language||''))lang='uz'}catch(e){}
+const apply=l=>{lang=l;const t=T[l];document.documentElement.lang=l;
+ document.querySelectorAll('[data-i]').forEach(e=>{const v=t[e.dataset.i];e.innerHTML=v;e.hidden=v===''});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ try{localStorage.setItem('scio-lang',l)}catch(e){}};
+const flash=(b,k,url)=>async()=>{const t=T[lang];try{await navigator.clipboard.writeText(url);b.textContent=t[k+'d']}catch(e){b.textContent=t.sel}setTimeout(()=>b.textContent=T[lang][k],2200)};
+const wire=()=>{
+ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.l)));
+ const cp=document.getElementById('cp');cp.addEventListener('click',flash(cp,'cp','scioailab@gmail.com'));
+ const sh=document.getElementById('sh');sh.addEventListener('click',flash(sh,'sh',PAGE));
+ const bar=document.getElementById('bar'),hero=document.querySelector('header');
+ const io=new IntersectionObserver(([e])=>bar.classList.toggle('on',!e.isIntersecting));io.observe(hero);
+ apply(lang)};
+
+document.getElementById('list').innerHTML=L.map(([n,h,u,w],i)=>`<li style="--n:${i}"><a href="${u}" target="_blank" rel="noopener"><span><span class="nm">${n}</span><span class="hd">${h}</span></span><span class="wt" data-i="${w}"></span><span class="go" aria-hidden="true">→</span></a></li>`).join('');
+wire();
+
+const c=document.getElementById('sky'),x=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,stars=[],emb=[],raf=0;
+const spawn=()=>({x:W*(.15+Math.random()*.7),y:H*(.8+Math.random()*.25),v:.25+Math.random()*.7,r:Math.random()*1.8+.6,l:Math.random(),s:Math.random()*2-1});
+const frame=t=>{x.clearRect(0,0,W,H);
+ for(const s of stars){x.globalAlpha=s.a*(.65+.35*Math.sin(t/900+s.t));x.fillStyle='#F4EFE6';x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill()}
+ for(const e of emb){if(!still){e.y-=e.v;e.x+=Math.sin((t/700)+e.l*9)*.35*e.s;e.l+=.004}
+  const k=Math.max(0,1-e.l);x.globalAlpha=k*.9;x.fillStyle=e.r>1.6?'#F5C25B':'#F2703F';x.beginPath();x.arc(e.x,e.y,e.r*k+.2,0,7);x.fill();
+  if(e.l>=1||e.y<H*.25)Object.assign(e,spawn(),{l:0})}
+ x.globalAlpha=1;if(!still)raf=requestAnimationFrame(frame)};
+const fit=()=>{const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+ stars=Array.from({length:Math.round(W*H/2600)},()=>({x:Math.random()*W,y:Math.random()*H*.8,r:Math.random()*1.2+.2,a:Math.random()*.6+.2,t:Math.random()*6}));
+ emb=Array.from({length:Math.round(W/14)},spawn);if(still)frame(0)};
+const ro=new ResizeObserver(()=>{cancelAnimationFrame(raf);fit();if(!still)raf=requestAnimationFrame(frame)});ro.observe(c);
+}
+</script>
+</body>
+</html>
